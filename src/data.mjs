@@ -1,0 +1,93 @@
+// Everything the pages are built from: site facts, photo credits, galleries.
+
+export const site = {
+  url: 'https://photography.karanobe.com',
+  name: 'KaranObe Photography',
+  author: 'Karan Oberoi',
+  authorUrl: 'https://karanobe.com/',
+  github: 'https://github.com/karanobe',
+  linkedin: 'https://www.linkedin.com/in/karanobe/',
+};
+
+// id: [Pexels page slug, photographer, alt text]
+export const photos = {
+  4942793: ['a-newlywed-couple-standing-near-the-cliff-4942793', 'Nataliya Vaitkevich', 'Bride and groom holding each other at the edge of a sandstone cliff above a wide desert valley'],
+  4942881: ['bride-with-her-wedding-dress-blowing-in-the-wind-in-the-desert-4942881', 'Nataliya Vaitkevich', 'Bride turning on a desert ridge with her tulle skirt caught by the wind'],
+  4942878: ['woman-in-wedding-dress-on-desert-looking-back-over-shoulder-4942878', 'Nataliya Vaitkevich', 'Bride looking back over her shoulder in the desert, hair blowing sideways'],
+  4942920: ['a-couple-wedding-pictorial-in-the-desert-4942920', 'Nataliya Vaitkevich', 'Bride and groom walking hand in hand across pale desert stones'],
+  4942803: ['newlywed-couple-sitting-on-a-rock-formation-4942803', 'Nataliya Vaitkevich', 'Newlyweds sitting on a rock ledge while a road winds along the ridge behind them'],
+  4942876: ['a-couple-in-their-wedding-dress-out-in-the-desert-4942876', 'Nataliya Vaitkevich', 'A guitarist in the foreground plays while the groom lifts the bride at the cliff edge'],
+  5865140: ['bride-in-wedding-dress-standing-in-wilderness-5865140', 'Mengliu Di', 'Bride in a fitted lace dress facing the hills with her veil flying to one side'],
+  12187671: ['portrait-of-bride-and-groom-on-seashore-12187671', 'Asdrubal Luna', 'Couple standing on dark rocks above the sea, the groom holding up a white smoke flare'],
+  2122361: ['woman-standing-beside-body-of-water-2122361', 'Kyle Roxas', 'Bride in a beaded bodice standing by grey water under a bright overcast sky'],
+  2122354: ['woman-wearing-white-wedding-dress-near-body-of-water-2122354', 'Kyle Roxas', 'Bride with her face turned to the light on a rocky shoreline'],
+  10733485: ['newlywed-couple-walking-on-the-beach-10733485', 'Miriam Salgado', 'Barefoot couple holding hands on the sand, trousers rolled and dress lifted clear of the tide'],
+  5085332: ['delighted-newlywed-couple-walking-on-beach-5085332', 'Jonathan Borba', 'Laughing newlyweds walking arm in arm along wet sand at dusk'],
+  34294442: ['romantic-sunset-beach-wedding-portrait-34294442', 'Mark Umbrella', 'Silhouette of a veiled bride against a hazy golden bay'],
+  23625971: ['bride-throwing-a-veil-over-the-groom-23625971', 'Manny Rodriguez', 'Bride laughing as she lifts her veil over the groom'],
+  13924636: ['photo-of-a-bride-and-a-groom-head-to-head-13924636', 'John B.', 'Bride and groom resting forehead to forehead with the sun setting between them'],
+  19083450: ['bride-standing-in-the-arched-hallway-19083450', 'Van Anh Nguyen', 'Bride far down a tall stone passage of pointed arches, veil lifted by the wind'],
+  40930435: ['elegant-wedding-couple-in-grand-hallway-40930435', 'Geni Hoka', 'Couple framed by marble columns in a grand hall lit from behind'],
+  17221301: ['back-view-of-bride-and-groom-walking-up-the-stairs-17221301', 'Rina Mayer', 'Newlyweds climbing a dark iron staircase, her veil trailing on the steps'],
+  3350335: ['photo-of-couple-walking-on-cobblestone-street-3350335', 'Image Studio', 'Couple walking away down a narrow cobbled street, the bride in a patch of sun'],
+  20991878: ['newlyweds-in-car-20991878', 'Kübra Bushi', 'A bride’s arm hanging from a vintage car window with her bouquet, in black and white'],
+  31953145: ['elegant-bride-and-groom-in-convertible-car-31953145', 'Photography Maghradze PH', 'Bride in a tiara smiling from the passenger seat of an open-top car'],
+  19216794: ['newlywed-couple-walking-down-the-city-street-19216794', 'Yoav Franco', 'Newlyweds running down the middle of a palm-lined city street, in black and white'],
+  15864610: ['loving-bride-and-groom-posing-under-arch-in-castle-15864610', 'Phong Đoàn', 'Tiny figures of a couple inside a stone archway, surrounded by blank wall'],
+  30061510: ['bride-ascending-dolmabahce-palace-steps-in-istanbul-30061510', 'Murat Akpınar', 'Bride on the curved marble steps of an ornate palace, her train spread behind her'],
+  4364778: ['woman-in-white-robe-standing-beside-white-curtain-4364778', 'Giuseppe Messina', 'Bride in a robe smiling at her dress as it hangs in front of a bright window, in black and white'],
+  14784846: ['wedding-rings-and-wedding-vows-on-a-table-14784846', 'Eugenia Remark', 'Ring boxes, a vow book tied with ribbon and handwritten letters laid out on a table'],
+  32862208: ['elegant-man-adjusting-cufflinks-on-suit-32862208', 'Jitu', 'Close view of hands fastening a cufflink on a white shirt'],
+  574011: ['wedding-reception-574011', 'Lukas Blazek', 'White folding chairs and a draped arch at the end of a pale aisle on a green hilltop'],
+  20892660: ['laughing-newlyweds-walking-in-ceremony-in-garden-20892660', 'Lilen Diaz', 'Newlyweds laughing down the aisle as red petals fall around them'],
+  15865462: ['newlyweds-holding-hands-and-walking-in-sunlight-over-field-15865462', 'Danik Prihodko', 'Bride in a wide-brimmed hat and groom in tweed walking through a wheat field in low sun'],
+  15865439: ['elegant-groom-and-bride-posing-on-field-against-sun-in-sky-15865439', 'Danik Prihodko', 'Couple standing close in tall wheat with the sun directly behind them'],
+  15865466: ['laughing-newlyweds-on-field-15865466', 'Danik Prihodko', 'Bride laughing as the groom kisses her shoulder in a wheat field'],
+  34597474: ['outdoor-wedding-reception-with-string-lights-34597474', 'Caleb Oquendo', 'String lights glowing over long reception tables under a deep blue evening sky'],
+  28976226: ['elegant-outdoor-wedding-reception-setup-28976226', 'Angel Ayala', 'Long tables set in a walled courtyard at dusk with bulbs strung overhead'],
+  15865306: ['bride-and-groom-dancing-with-fireworks-in-dark-15865306', 'Danik Prihodko', 'Couple dancing in silhouette in front of a wall of white fireworks'],
+  5005252: ['happy-friends-and-newlywed-couple-celebrating-wedding-at-night-5005252', 'Анна Хазова', 'Newlyweds cheering between two rows of friends holding sparklers at night'],
+  19154727: ['couple-on-beach-at-night-19154727', 'Jonathan Borba', 'Couple on a dark beach beneath the Milky Way'],
+};
+
+export const galleries = [
+  {
+    slug: 'desert', name: 'Desert', cover: 4942881, theme: 'gold', old: 'couple-1',
+    title: 'Desert wedding gallery',
+    line: 'Hard sun, pale stone and a wind that does half the posing.',
+    intro: 'Nearly everything here comes from one real shoot, which is why the light holds together from frame to frame. The first photograph is the one behind the opening scene of this site, shown in its original afternoon light.',
+    desc: 'A sample desert wedding gallery: cliff edges, wind and hard afternoon sun. Part of a photography website concept by Karan Oberoi, using credited stock photos.',
+    rows: [[4942793], [4942878, 4942920], [4942803], [5865140, 4942876]],
+  },
+  {
+    slug: 'coast', name: 'Coast', cover: 12187671, theme: 'noon', old: 'couple-2',
+    title: 'Coastal wedding gallery',
+    line: 'Water works like a second sky, so faces are lit from both sides.',
+    intro: 'Seven photographers and several different shores, put in order from flat grey morning to the last sun on the bay, and then the stars. The sequence does the work that a single shoot would normally do.',
+    desc: 'A sample coastal wedding gallery, from grey morning to a beach under the stars. Part of a website concept by Karan Oberoi, using credited stock photos.',
+    rows: [[2122361], [2122354, 10733485], [5085332], [13924636, 23625971], [34294442, 19154727]],
+  },
+  {
+    slug: 'city', name: 'City', cover: 19083450, theme: 'night', old: 'couple-3',
+    title: 'City wedding gallery',
+    line: 'Arches, staircases and one lucky patch of sun between buildings.',
+    intro: 'In a city the light arrives in pieces. These frames were chosen because the building decides where the couple stands, and because the figures can be very small without getting lost.',
+    desc: 'A sample city wedding gallery: stone arches, staircases and street light. Part of a photography website concept by Karan Oberoi, using credited stock photos.',
+    rows: [[40930435], [17221301, 3350335, 20991878], [31953145], [30061510, 15864610, 19216794]],
+  },
+];
+
+export const places = [
+  ['Orange County, California', 33.62, -117.93, 'America/Los_Angeles'],
+  ['Yosemite, California', 37.73, -119.57, 'America/Los_Angeles'],
+  ['New York City', 40.71, -74.01, 'America/New_York'],
+  ['Tulum, Mexico', 20.21, -87.46, 'America/Cancun'],
+  ['Seville, Spain', 37.38, -5.99, 'Europe/Madrid'],
+  ['Lake Como, Italy', 45.99, 9.26, 'Europe/Rome'],
+  ['Santorini, Greece', 36.39, 25.46, 'Europe/Athens'],
+  ['Reykjavík, Iceland', 64.15, -21.94, 'Atlantic/Reykjavik'],
+  ['Udaipur, India', 24.58, 73.68, 'Asia/Kolkata'],
+  ['Bali, Indonesia', -8.51, 115.26, 'Asia/Makassar'],
+  ['Cape Town, South Africa', -33.92, 18.42, 'Africa/Johannesburg'],
+  ['Queenstown, New Zealand', -45.03, 168.66, 'Pacific/Auckland'],
+];
